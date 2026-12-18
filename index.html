@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dennis Osagiede's Software Development Portfolio">
+    <title>Dennis Osagiede | Developer Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a class="site-title" href="#home">Dennis Osagiede</a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div>
+                    <p class="eyebrow">Software Development Student</p>
+                    <h1>Hello, I’m <span>Dennis Osagiede</span>.</h1>
+                    <p class="hero-text">
+                        I am a software development student passionate about building practical applications, solving problems, and creating reliable software solutions. My interests include software engineering, web development, artificial intelligence, and databases.
+                    </p>
+                    <div class="button-row">
+                        <a class="button primary" href="#projects">View My Projects</a>
+                        <a class="button secondary" href="assets/student-resume.pdf" target="_blank" rel="noopener">View Résumé</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container narrow">
+                <p class="section-label">About Me</p>
+                <h2>Who I Am as a Developer</h2>
+                <p>
+                    I am currently pursuing a bachelor's degree in Software Development at Full Sail University. I enjoy creating applications that solve everyday problems and exploring how technology can improve people's lives. I am currently strengthening my programming, debugging, database integration, and project management skills. My goal is to become a software engineer and build innovative, reliable applications.
+                </p>
+
+                <div class="skills-grid">
+                    <article class="info-card">
+                        <h3>Languages</h3>
+                        <p>C++, HTML, CSS, JavaScript, SQL</p>
+                    </article>
+
+                    <article class="info-card">
+                        <h3>Tools</h3>
+                        <p>Visual Studio, VS Code, Git, GitHub, SQLite</p>
+                    </article>
+
+                    <article class="info-card">
+                        <h3>Technical Skills</h3>
+                        <p>Object-oriented programming, classes, vectors, pointers, input validation, debugging, version control, and project planning.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section alternate-background">
+            <div class="container">
+                <p class="section-label">Featured Work</p>
+                <h2>Projects</h2>
+                <p class="section-intro">
+                    This project demonstrates my programming skills and development progress during my Project and Portfolio course at Full Sail University.
+                </p>
+
+                <div class="project-grid">
+                    <article class="project-card">
+                        <img src="images/inventory-tracker.png" alt="Grocery Inventory Tracker running in the C++ console">
+
+                        <div class="project-content">
+                            <p class="project-type">C++ Console Application</p>
+                            <h3>Grocery Inventory Tracker</h3>
+                            <p>
+                                The Grocery Inventory Tracker is a console-based application that helps users manage their groceries, track quantities, monitor expiration dates, and identify items that need replenishment. It uses a SQLite database to preserve inventory information between sessions.
+                            </p>
+
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Interactive console menu.</li>
+                                <li>Add and view grocery items.</li>
+                                <li>Update quantities and expiration dates.</li>
+                                <li>Low-stock and out-of-stock alerts.</li>
+                                <li>Duplicate prevention and input validation.</li>
+                                <li>Persistent SQLite database storage.</li>
+                            </ul>
+
+                            <h4>Tools and Technologies</h4>
+                            <p>
+                                C++, SQLite, SQL, Visual Studio, Git, GitHub, and object-oriented programming.
+                            </p>
+
+                            <h4>Development Challenge</h4>
+                            <p>
+                                One of my biggest challenges was integrating SQLite into Visual Studio. I encountered compilation errors involving the SQLite header file. I resolved the issue by correcting the database integration and rebuilding the project. I then tested the application by closing and reopening it to confirm that grocery information was saved correctly.
+                            </p>
+
+                            <h4>What I Learned</h4>
+                            <p>
+                                This project improved my understanding of object-oriented programming, vectors, pointers, input validation, debugging, and database integration. I also learned how to organize development tasks using GitHub Issues, milestones, branches, and pull requests.
+                            </p>
+
+                            <div class="project-links">
+                                <a class="text-link" href="https://github.com/ddenstar/COS1-Project" target="_blank" rel="noopener">View Repository</a>
+                                <a class="text-link" href="https://youtu.be/eikAL2vyd24" target="_blank" rel="noopener">Watch Demo</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container narrow contact-section">
+                <p class="section-label">Contact</p>
+                <h2>Let’s Connect</h2>
+                <p>
+                    I'm Dennis Osagiede, and I am interested in software engineering opportunities, internships, and collaborative development projects. Feel free to connect with me through my professional profiles.
+                </p>
+
+                <div class="contact-links">
+                    <a class="button primary" href="https://github.com/ddenstar" target="_blank" rel="noopener">GitHub</a>
+                    <a class="button secondary" href="https://www.linkedin.com/in/dennis-osagiede-a4b028221" target="_blank" rel="noopener">LinkedIn</a>
+                    <a class="button secondary" href="mailto:tcflicxer@gmail.com">Professional Email</a>
+                    <a class="button secondary" href="assets/student-resume.pdf" target="_blank" rel="noopener">View Résumé</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Dennis Osagiede. Built with HTML, CSS, GitHub, and GitHub Pages.</p>
+        </div>
+    </footer>
+</body>
+</html>
